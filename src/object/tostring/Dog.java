@@ -1,4 +1,4 @@
-package tostring;
+package object.tostring;
 
 public class Dog {
 

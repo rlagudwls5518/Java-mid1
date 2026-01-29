@@ -1,4 +1,4 @@
-package tostring;
+package object.tostring;
 
 public class ToStringMain1 {
     public static void main(String[] args) {
